@@ -1,0 +1,11 @@
+
+streamlit
+pandas
+PyMuPDF
+numpy
+scikit-learn
+torch
+transformers
+rouge-score
+sacrebleu
+bert-score
