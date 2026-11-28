@@ -1,5 +1,11 @@
 # AI Research Paper Summarization and Model Comparison
 
+## Live Demo
+
+**Live Application:** [AI Research Paper Summarization](https://ai-research-paper-summarization-dcydjyxjzdbez4bqqtr8sz.streamlit.app/)
+
+
+Click the link above to access the deployed application and upload a research paper PDF to generate and compare summaries using TextRank, T5, and the proposed Hybrid model.
 An AI-based research paper summarization system that extracts content from PDF research papers, generates summaries using TextRank, T5, and a proposed Hybrid approach, and compares their performance using evaluation metrics.
 
 The application provides a user-friendly Streamlit dashboard for uploading research papers, generating summaries, comparing models, and visualizing evaluation results.
