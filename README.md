@@ -2,6 +2,8 @@
 
 An AI-based research paper summarization system that extracts content from PDF research papers, generates summaries using TextRank, T5, and a proposed Hybrid approach, and compares their performance using evaluation metrics.
 
+The application provides a user-friendly Streamlit dashboard for uploading research papers, generating summaries, comparing models, and visualizing evaluation results.
+
 ## Features
 
 - Upload research papers in PDF format.
@@ -22,15 +24,30 @@ An AI-based research paper summarization system that extracts content from PDF r
 - Visualize model performance through graphs.
 - Download generated summaries and evaluation results.
 
+## Application Screenshots
+
+The application provides an interactive dashboard for research paper summarization and model comparison.
+
+![Research Paper Summarization Dashboard](screenshots/dashboard.png)
+
+## Demo Video
+
+Watch the project demonstration:
+
+[View Project Demo](YOUR_VIDEO_LINK)
+
 ## Models and Methodology
 
 ### 1. TextRank
+
 An extractive summarization approach that identifies important sentences from the research paper using sentence similarity and ranking.
 
 ### 2. T5
+
 An abstractive summarization approach using a pretrained Transformer model to generate concise summaries.
 
 ### 3. Proposed Hybrid Model
+
 Combines TextRank and T5. TextRank first identifies important sentences, and T5 generates the final summary from the selected content.
 
 ## Technologies Used
@@ -68,6 +85,9 @@ AI-Research-Paper-Summarization/
 │
 ├── results/
 │   └── .gitkeep
+│
+├── screenshots/
+│   └── dashboard.png
 │
 └── sample_papers/
     └── README.txt
