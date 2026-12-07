@@ -128,7 +128,7 @@ def split_abstract(text):
     abstract = text[start:start + end.start()].strip()
     if not 40 <= len(abstract.split()) <= 450:
         return None, text
-    body = text[:match.start()] + " " + text[start + end.start():]
+    body = text[start + end.start():].strip()
     return abstract, body
 
 
